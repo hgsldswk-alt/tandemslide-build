@@ -1,0 +1,114 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "1 rig": {},
+    "Accent colors": {},
+    "Add re-weigh": {},
+    "Amber": {},
+    "An axle is still over its limit.": {},
+    "An axle or gross weight was over its limit.": {},
+    "Appearance": {},
+    "CSV export": {},
+    "Calculate fifth-wheel adjustment": {},
+    "Calculate with trailer calibration": {},
+    "Cancel": {},
+    "Check rear slide against KPRA": {},
+    "Check whether a rear slide fits the clearance you set.": {},
+    "Choose amber, ocean blue or pine green for controls.": {},
+    "Close": {},
+    "Common: ~250 lb per hole on 6″ spacing. Premium can calibrate the estimate from logged re-weighs.": {},
+    "Confirm rear clearance and local limits before sliding.": {},
+    "Continue": {},
+    "Continue with the free version": {},
+    "Couldn’t load the price. Check your connection and try again.": {},
+    "Couldn’t restore. Please try again.": {},
+    "Couldn’t set the reminder. Check notification permissions.": {},
+    "Difference between the predicted and measured drive-axle weight.": {},
+    "Drive-axle prediction error": {},
+    "Edit re-weigh": {},
+    "Export CSV": {},
+    "Extra re-weigh reminders": {},
+    "Fifth-wheel adjustments": {},
+    "Find older tickets and track drive-axle prediction error.": {},
+    "Free version": {},
+    "Full": {},
+    "Full history & charts": {},
+    "Get a better estimate for the rig you drive.": {},
+    "Get an earlier nudge and a follow-up for a pending ticket.": {},
+    "History": {},
+    "In 15 minutes": {},
+    "In 5 and 15 minutes": {},
+    "Included": {},
+    "KPRA check": {},
+    "Keep records for every tractor and trailer you drive.": {},
+    "Loading price…": {},
+    "No improving adjustment found": {},
+    "No previous purchase found for this Apple ID.": {},
+    "No recent tickets.": {},
+    "No subscriptions. No ads.": {},
+    "Notice": {},
+    "OK": {},
+    "Ocean blue": {},
+    "One purchase. Lifetime access.": {},
+    "One-time purchase $4.99": {},
+    "One-time purchase %@": {},
+    "Open full history": {},
+    "Pine green": {},
+    "Prediction accuracy": {},
+    "Premium": {},
+    "Premium access ends in %lld days": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Premium access ends in %lld day"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Premium access ends in %lld days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Premium unlocked": {},
+    "Purchase didn’t go through. Please try again.": {},
+    "Purchase is pending approval.": {},
+    "Purchases restored.": {},
+    "Re-weigh reminder": {},
+    "Re-weigh reminder scheduled": {},
+    "Recent": {},
+    "Remind me": {},
+    "Restore Purchases": {},
+    "Retry price lookup": {},
+    "Saved tickets": {},
+    "See how many notches to move when tandems alone leave an axle over.": {},
+    "Selected": {},
+    "Send your scale history to a spreadsheet.": {},
+    "Set rear slide limit": {},
+    "Share or reuse a fleet trailer’s setup.": {},
+    "TANDEM SLIDING ALONE LEAVES AN AXLE OVER LIMIT": {},
+    "Tandem advice": {},
+    "The App Store couldn’t verify this purchase.": {},
+    "Tractor / trailer": {},
+    "Trailer calibration": {},
+    "Trailer codes": {},
+    "Try this Premium feature once for free": {},
+    "Unlimited": {},
+    "Unlimited rigs & tickets": {},
+    "Unlock Premium": {},
+    "Up to 5": {},
+    "Use trailer calibration": {},
+    "Use your re-weighs to estimate weight transfer on your trailer.": {},
+    "Weight unit: %@": {},
+    "When parked safely, record your second scale ticket.": {}
+  },
+  "version": "1.0"
+}
